@@ -1,0 +1,7 @@
+{
+  "bgm.seteon": {
+    "sounds": [
+      { "name": "liargame:bgm/seteon", "stream": true }
+    ]
+  }
+}
